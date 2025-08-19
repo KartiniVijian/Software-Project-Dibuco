@@ -1,0 +1,19 @@
+import string
+
+def remove_punctuation(input_string):
+    # Make a translation table that maps all punctuation characters to None
+    translator = str.maketrans("", "", string.punctuation)
+
+    # Apply the translation table to the input string
+    result = input_string.translate(translator)
+    result = result.translate({ord("\n"): None})
+    result = result.translate({ord("\t"): None})
+    return result
+
+# Sample string with punctuation marks and spaces
+text = "Hello, world! This isn't a sample string with punctuation. And spaces!"
+
+# Remove punctuation from the string
+output = remove_punctuation(text)
+print(output)
+

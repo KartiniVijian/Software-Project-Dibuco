@@ -1,0 +1,2914 @@
+[
+    {
+        "chunk": "RussiaUkraine War Supported by\nThe hourlong call centered on what German officials said was a push to end the war in Ukraine It was the first in two years between Mr Putin and Chancellor Olaf Scholz\nBy Jim TankersleyChristopher F Schuetze and Anatoly Kurmanaev\nReporting from Berlin\nGerman Chancellor Olaf Scholz and President Vladimir V Putin of Russia spoke by phone for an hour on Friday the first discussion between Mr Putin and a sitting leader of a large Western country since late 2022\nGerman authorities said the call centered on prospects for ending the war in Ukraine\nThe Kremlin confirmed the conversation and said Mr Scholz initiated the call\nMr Scholz called on Mr Putin to end the war contending that Russia had not achieved its goals after almost three years according to the German government’s summary of the call Mr Scholz condemned Russian attacks on civilian infrastructure and assured Mr Putin that Germany would continue to assist Ukraine\nMr Scholz also told Mr Putin he believes that the deployment of North Korean troops to assist Russia in Ukraine amounts to a serious escalation of the conflict according to the summary\nDespite Mr Scholz’s apparent criticism of Russia’s invasion the call suggests that contact between the Kremlin and western powers may increase following the election last week of Donald J Trump in the American presidential election\nMr Trump has expressed skepticism over continued American aid to Ukraine and has promised to push for immediate peace talks injecting new uncertainty into the West’s support for Ukraine’s war effort",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/scholz-putin-russia-germany-call.html",
+            "title": "Putin Talks With German Chancellor, Breaking Ice With the West",
+            "date": "2024-11-15T15:41:40+0000",
+            "authors": {
+                "person": [
+                    {
+                        "firstname": "Jim",
+                        "lastname": "Tankersley",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    },
+                    {
+                        "firstname": "Christopher",
+                        "lastname": "Schuetze",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 2
+                    },
+                    {
+                        "firstname": "Anatoly",
+                        "lastname": "Kurmanaev",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 3
+                    }
+                ]
+            },
+            "keywords": [
+                {
+                    "name": "subject",
+                    "value": "Russian Invasion of Ukraine (2022)",
+                    "rank": 1,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Putin, Vladimir V",
+                    "rank": 2,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Scholz, Olaf (1958- )",
+                    "rank": 3,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Zelensky, Volodymyr",
+                    "rank": 4,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Germany",
+                    "rank": 5,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Russia",
+                    "rank": 6,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Ukraine",
+                    "rank": 7,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "International Relations",
+                    "rank": 8,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "Peace Process",
+                    "rank": 9,
+                    "major": "N"
+                }
+            ],
+            "chunk_id": "1",
+            "NER": [
+                {
+                    "text": "Putin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Mr Scholz",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Anatoly Kurmanaev",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Olaf Scholz",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "North Korean",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Kremlin",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Scholz",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Donald J Trump",
+                    "label": "ORG"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Western",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Russia",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Ukraine",
+                    "label": "GPE"
+                },
+                {
+                    "text": "American",
+                    "label": "NORP"
+                },
+                {
+                    "text": "West",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Vladimir V Putin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Jim TankersleyChristopher F Schuetze",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Russian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Trump",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Olaf Scholz",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "RussiaUkraine War Supported",
+                    "label": "ORG"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.8345327377319336
+            },
+            "Key Phrases": [
+                [
+                    "mr",
+                    "scholz",
+                    "ukraine",
+                    "putin",
+                    "war",
+                    "call",
+                    "german",
+                    "russia",
+                    "push",
+                    "end"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "According to the Kremlin Mr Putin told his German counterpart that any peace deal in Ukraine must be based on “new territorial realities and most importantly address the root causes of the conflict”\nMr Putin has repeatedly used these euphemisms to signal that Russia will not hand over Ukrainian territory it has captured and will demand guarantees of Ukrainian neutrality — for instance an agreement that Ukraine would not join NATO\nMr Putin told Mr Scholz that he is open to resuming peace talks with Kyiv on those terms the Kremlin said\nChristian Mölling a former security expert at the German Council of Foreign Relations said the possibility that Mr Trump could try to negotiate peace between Russia and Ukraine is a possible reason for the timing of the call “The Europeans are worried that Trump could negotiate over their heads” he said “They want to make sure they are at the table too”\nBut Mr Mölling warned that such a call also carries risks “Each side will use the call to strengthen their own narrative” he said noting that Mr Putin can say it shows the Europeans have no choice but to talk\nIn Russia proKremlin commentators also presented the call as evidence of the West’s failure to isolate Russia\n“The reason for the call — Scholz has elections coming up and voters are strongly demanding that Germany moves toward peace and not war” Sergei Markov a Moscow political analyst and former Kremlin adviser wrote on his Telegram channel “We await other calls from Western leaders”\nThe German chancellor spoke with President Volodymyr Zelensky of Ukraine before the call with Mr Putin and he planned to call Mr Zelensky again to update him Mr Scholz’s spokesman said the outreach was tightly coordinated with the G7 partners",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/scholz-putin-russia-germany-call.html",
+            "title": "Putin Talks With German Chancellor, Breaking Ice With the West",
+            "date": "2024-11-15T15:41:40+0000",
+            "authors": {
+                "person": [
+                    {
+                        "firstname": "Jim",
+                        "lastname": "Tankersley",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    },
+                    {
+                        "firstname": "Christopher",
+                        "lastname": "Schuetze",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 2
+                    },
+                    {
+                        "firstname": "Anatoly",
+                        "lastname": "Kurmanaev",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 3
+                    }
+                ]
+            },
+            "keywords": [
+                {
+                    "name": "subject",
+                    "value": "Russian Invasion of Ukraine (2022)",
+                    "rank": 1,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Putin, Vladimir V",
+                    "rank": 2,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Scholz, Olaf (1958- )",
+                    "rank": 3,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Zelensky, Volodymyr",
+                    "rank": 4,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Germany",
+                    "rank": 5,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Russia",
+                    "rank": 6,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Ukraine",
+                    "rank": 7,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "International Relations",
+                    "rank": 8,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "Peace Process",
+                    "rank": 9,
+                    "major": "N"
+                }
+            ],
+            "chunk_id": "2",
+            "NER": [
+                {
+                    "text": "Putin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Sergei Markov",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Mr Mölling",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Zelensky",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Kremlin",
+                    "label": "ORG"
+                },
+                {
+                    "text": "the German Council of Foreign Relations",
+                    "label": "ORG"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Ukrainian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Telegram",
+                    "label": "ORG"
+                },
+                {
+                    "text": "G7",
+                    "label": "PRODUCT"
+                },
+                {
+                    "text": "Trump",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Western",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Russia",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "NATO",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Ukraine",
+                    "label": "GPE"
+                },
+                {
+                    "text": "West",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Trump",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Europeans",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Volodymyr Zelensky",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Scholz",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Moscow",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Christian Mölling",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Ukrainian",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9933813810348511
+            },
+            "Key Phrases": [
+                [
+                    "mr",
+                    "call",
+                    "putin",
+                    "peace",
+                    "ukraine",
+                    "russia",
+                    "kremlin",
+                    "german",
+                    "scholz",
+                    "ukrainian"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "In his nightly address in Kyiv Mr Zelensky called Mr Scholz’s decision to speak with Mr Putin “a Pandora’s box”\n“Now there may be other conversations other calls” he said “Just a lot of words And this is exactly what Putin has been wanting for a long time it is extremely important for him to weaken his isolation Russia’s isolation and to conduct ordinary negotiations that will not end in anything”\nThe call could also help Mr Scholz domestically Facing early elections in February Mr Scholz is dealing with powerful political parties outside the political mainstream that demand negotiations with Russia\nMr Scholz had said in October that he was open to resuming direct communication with Mr Putin but Dmitry S Peskov the Kremlin spokesman dismissed the idea several times saying that there was no reason for a call according to Russian media\n“We are hearing words coming from Berlin — Scholz’s words about his readiness to open a dialogue” Mr Peskov told reporters on Oct 19 “These are important words because just a short time ago Germany was among the countries of the collective West that categorically rejected any contacts with Putin”\nSince then Mr Scholz has seen his governing coalition splinter Mr Scholz’s Social Democratic party trails its largest mainstream rival the Christian Democrats badly in the polls ahead of the February elections\nBut those two parties have largely agreed on continued support for Ukraine even as surging populist parties on the far left and the far right have called for Germany to end its support for Kyiv The call comes as Mr Scholz and other world leaders are getting ready to meet in Brazil for the G20 summit starting on Monday",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/scholz-putin-russia-germany-call.html",
+            "title": "Putin Talks With German Chancellor, Breaking Ice With the West",
+            "date": "2024-11-15T15:41:40+0000",
+            "authors": {
+                "person": [
+                    {
+                        "firstname": "Jim",
+                        "lastname": "Tankersley",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    },
+                    {
+                        "firstname": "Christopher",
+                        "lastname": "Schuetze",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 2
+                    },
+                    {
+                        "firstname": "Anatoly",
+                        "lastname": "Kurmanaev",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 3
+                    }
+                ]
+            },
+            "keywords": [
+                {
+                    "name": "subject",
+                    "value": "Russian Invasion of Ukraine (2022)",
+                    "rank": 1,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Putin, Vladimir V",
+                    "rank": 2,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Scholz, Olaf (1958- )",
+                    "rank": 3,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Zelensky, Volodymyr",
+                    "rank": 4,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Germany",
+                    "rank": 5,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Russia",
+                    "rank": 6,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Ukraine",
+                    "rank": 7,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "International Relations",
+                    "rank": 8,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "Peace Process",
+                    "rank": 9,
+                    "major": "N"
+                }
+            ],
+            "chunk_id": "3",
+            "NER": [
+                {
+                    "text": "Putin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Scholz",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Zelensky",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Pandora",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Scholz",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Kremlin",
+                    "label": "ORG"
+                },
+                {
+                    "text": "G20",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Brazil",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Christian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Russia",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Ukraine",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Peskov",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "West",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Russian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Democrats",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Social Democratic party",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Dmitry S",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9954965114593506
+            },
+            "Key Phrases": [
+                [
+                    "mr",
+                    "scholz",
+                    "words",
+                    "putin",
+                    "call",
+                    "parties",
+                    "time",
+                    "important",
+                    "isolation",
+                    "negotiations"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "Mr Putin who used to participate in G20 summits had stated in October that he would not attend this year He is subject to arrest because Brazil is a signatory to the International Criminal Court which last year issued an arrest warrant for Mr Putin for war crimes involving the abduction and deportation of Ukrainian children\nOleg Matsnev contributed reporting\nJim Tankersley writes about economic policy at the White House and how it affects the country and the world He has covered the topic for more than a dozen years in Washington with a focus on the middle class More about Jim Tankersley\nChristopher F Schuetze is a reporter for The Times based in Berlin covering politics society and culture in Germany Austria and Switzerland More about Christopher F Schuetze\nAnatoly Kurmanaev covers Russia and its transformation following the invasion of Ukraine More about Anatoly Kurmanaev\nAdvertisement",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/scholz-putin-russia-germany-call.html",
+            "title": "Putin Talks With German Chancellor, Breaking Ice With the West",
+            "date": "2024-11-15T15:41:40+0000",
+            "authors": {
+                "person": [
+                    {
+                        "firstname": "Jim",
+                        "lastname": "Tankersley",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    },
+                    {
+                        "firstname": "Christopher",
+                        "lastname": "Schuetze",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 2
+                    },
+                    {
+                        "firstname": "Anatoly",
+                        "lastname": "Kurmanaev",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 3
+                    }
+                ]
+            },
+            "keywords": [
+                {
+                    "name": "subject",
+                    "value": "Russian Invasion of Ukraine (2022)",
+                    "rank": 1,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Putin, Vladimir V",
+                    "rank": 2,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Scholz, Olaf (1958- )",
+                    "rank": 3,
+                    "major": "N"
+                },
+                {
+                    "name": "persons",
+                    "value": "Zelensky, Volodymyr",
+                    "rank": 4,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Germany",
+                    "rank": 5,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Russia",
+                    "rank": 6,
+                    "major": "N"
+                },
+                {
+                    "name": "glocations",
+                    "value": "Ukraine",
+                    "rank": 7,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "International Relations",
+                    "rank": 8,
+                    "major": "N"
+                },
+                {
+                    "name": "subject",
+                    "value": "Peace Process",
+                    "rank": 9,
+                    "major": "N"
+                }
+            ],
+            "chunk_id": "4",
+            "NER": [
+                {
+                    "text": "Putin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Anatoly Kurmanaev",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Oleg Matsnev",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "the International Criminal Court",
+                    "label": "ORG"
+                },
+                {
+                    "text": "G20",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Brazil",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the White House",
+                    "label": "FAC"
+                },
+                {
+                    "text": "Ukrainian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Times",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Austria",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Russia",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Jim Tankersley",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Ukraine",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Washington",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Christopher F Schuetze",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Switzerland",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Anatoly Kurmanaev",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "POSITIVE",
+                "score": 0.6484982967376709
+            },
+            "Key Phrases": [
+                [
+                    "mr",
+                    "putin",
+                    "year",
+                    "jim",
+                    "tankersley",
+                    "christopher",
+                    "f",
+                    "schuetze",
+                    "anatoly",
+                    "kurmanaev"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "Institutions meant to promote civility from soccer to song have come under severe stress from rising antisemitism and antiimmigrant politics\nNew\nListen to articles\nTap the Play button at the top of any article to hear it read aloud\nBy Steven Erlanger\nReporting from Berlin\nThe various institutions of postwar Europe were intended to keep the peace bring warring peoples together and build a sense of continental attachment and even loyalty From the growth of the European Union itself to other softer organizations dealing with culture or sports the hope has always been to keep national passions within safe larger limits\nBut growing antisemitism increased migration and more extremist antiimmigrant parties have led to backlash and divisions rather than comity The long war in Gaza has only exacerbated these conflicts and their intensity especially among young Muslims and others who feel outraged by Israeli bombings and by the tens of thousands of deaths in Gaza a large proportion of them women and children",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "1",
+            "NER": [
+                {
+                    "text": "Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the European Union",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Steven Erlanger",
+                    "label": "PERSON"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9859986305236816
+            },
+            "Key Phrases": [
+                [
+                    "institutions",
+                    "antisemitism",
+                    "antiimmigrant",
+                    "promote",
+                    "civility",
+                    "soccer",
+                    "song",
+                    "severe",
+                    "stress",
+                    "politics"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "Those tensions were on full display in the recent violence surrounding a soccer match between an Israeli and a Dutch team in Amsterdam where the authorities are investigating what they call antisemitic attacks on Israeli fans as well as incendiary actions by both sides Amsterdam is far from the only example of the divisions in Europe over the Gaza war and of the challenges they present to European governments\nThe normally amusing Eurovision Song Contest which was held this year in Malmo Sweden a city with a significant Muslim population was marred by proPalestinian protests against Eden Golan a contestant from Israel which participates as a full member The original lyrics to her song “October Rain” in commemoration of the 1200 Israelis who died from the Hamasled attack on Oct 7 2023 which prompted Israel’s response in Gaza were rejected by organizers for their political nature so were altered to be less specific Her performance was met with booing and jeering from some in the audience but she did receive a wave of votes from online spectators pushing her to fifth place\nIt was hardly the demonstration of togetherness in art and silliness that organizers have always intended",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "2",
+            "NER": [
+                {
+                    "text": "Malmo Sweden",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Muslim",
+                    "label": "NORP"
+                },
+                {
+                    "text": "proPalestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Hamasled",
+                    "label": "ORG"
+                },
+                {
+                    "text": "the Gaza war",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "European",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Eden Golan",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Eurovision Song Contest",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Israelis",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Dutch",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9906995892524719
+            },
+            "Key Phrases": [
+                [
+                    "full",
+                    "israeli",
+                    "gaza",
+                    "song",
+                    "israel",
+                    "organizers",
+                    "tensions",
+                    "display",
+                    "recent",
+                    "violence"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "It was hardly the demonstration of togetherness in art and silliness that organizers have always intended\nIn Germany where supporting the existence of Israel is a “Staatsräson” a fundamental principle of the German state there have been numerous examples of antiIsrael and proPalestinian rallies Palestinian supporters say they too have felt marginalized their voices unheard or unheeded\nThe police in Germany have shut down proPalestinian conferences and denied entry to proPalestinian speakers while some German art organizations have withheld prizes to authors whom they have deemed to have been overly critical of Israel or of Israeli conduct in Gaza or the West Bank A year ago the Frankfurt Book Fair was accused of “shutting down” Palestinian voices after an awards ceremony to honor “Minor Detail” a novel by a Palestinian author Adania Shibli was canceled because of the war between Israel and Hamas\nJust this week a documentary film about life in the occupied West Bank that won the Berlin film festival this year “No Other Land” opened in German cinemas with renewed charges that it exhibits “antisemitic tendencies” according to the Berlin city website Berlinde",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "3",
+            "NER": [
+                {
+                    "text": "proPalestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "the Frankfurt Book Fair",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Detail",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Berlinde",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Staatsräson",
+                    "label": "GPE"
+                },
+                {
+                    "text": "West Bank",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Palestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Adania Shibli",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the West Bank",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Hamas",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9961196184158325
+            },
+            "Key Phrases": [
+                [
+                    "israel",
+                    "german",
+                    "propalestinian",
+                    "palestinian",
+                    "art",
+                    "germany",
+                    "voices",
+                    "west",
+                    "bank",
+                    "year"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "The director of the festival Tricia Tuttle rejected the charge and the website changed its wording\n“The Gaza war has infected everything” said Stefan Kornelius a senior editor of the German daily Süddeutsche Zeitung “The war causes people to position themselves and support a onesentence verdict on the Mideast” he said “It often runs counter to German Staatsräson on Israel which supports Israel whatever it takes and that counterreaction especially in the arts causes people to back the Palestinians with some intensity”\nWhat took place in Amsterdam however was of a different order and shook many in Europe beyond the Netherlands The match last week between an Israeli team Maccabi Tel Aviv and Amsterdam’s Ajax was part of the Europa League competition run by the Union of European Football Associations best known as UEFA\nWhile soccer has always been a deeply partisan sport stoking nationalism and sometimes related violence the sport’s near universality also provides a common bond and players from one country often play on teams in others",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "4",
+            "NER": [
+                {
+                    "text": "German Staatsräson",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Europa",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Mideast",
+                    "label": "LOC"
+                },
+                {
+                    "text": "The Gaza war",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Maccabi Tel Aviv",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Tricia Tuttle",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Stefan Kornelius",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "UEFA",
+                    "label": "ORG"
+                },
+                {
+                    "text": "the Union of European Football Associations",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Netherlands",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Palestinians",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Süddeutsche Zeitung",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "POSITIVE",
+                "score": 0.6188063621520996
+            },
+            "Key Phrases": [
+                [
+                    "war",
+                    "german",
+                    "people",
+                    "israel",
+                    "amsterdam",
+                    "sport",
+                    "director",
+                    "festival",
+                    "tricia",
+                    "tuttle"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "Fearing the kind of violence seen in Amsterdam the authorities in France which like the Netherlands has a significant minority of Arab and Muslim citizens deployed an extra 4000 police officers for a soccer match Thursday evening on the outskirts of Paris between the national teams of Israel and France\nPresident Emmanuel Macron his prime minister and two former French presidents attended the match in a show of solidarity against antisemitism and though demonstrators protested nearby there was only a minor skirmish in the stands that the police quickly controlled Passions have been running high In Germany Berlin police are investigating reports that a youth team of Makkabi Berlin a Jewish football club was chased by a crowd yelling “Free Palestine” and bearing sticks and knives after a match with another Berlin club The police said that they were investigating the incident on grounds of breach of the peace incitement and insult\nIf Oct 7 changed so much for Israel and Jews abroad Israel’s asymmetric response which has brought accusations of multiple war crimes and even genocide has changed much for Arabs and Muslims in Europe too Many Muslims in Europe say they feel threatened themselves",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "5",
+            "NER": [
+                {
+                    "text": "French",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Arab",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Jews",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Emmanuel Macron",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Makkabi Berlin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Muslim",
+                    "label": "NORP"
+                },
+                {
+                    "text": "France",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Arabs",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Netherlands",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Paris",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Jewish",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9946158528327942
+            },
+            "Key Phrases": [
+                [
+                    "police",
+                    "berlin",
+                    "match",
+                    "club",
+                    "much",
+                    "muslims",
+                    "kind",
+                    "violence",
+                    "amsterdam",
+                    "authorities"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "The rise of extremist nationalist parties like the Alternative for Germany which has numerous neoNazi members and has used racist language to condemn immigration and call for the expulsion of nonnative German citizens has heightened those anxieties\nAiman Mazyek chairman of the Central Council of Muslims in Germany said that there is “a climate of fear” among Muslims since Oct 7 “Many Muslims in our country are uneasy they’re afraid to speak out at all and feel intimidated by the debate” he said There have been attacks on mosques and “on Muslims and also those who are perceived to be Muslims at a rate like never before” he said\nAccording to the European Union Agency for Fundamental Rights which monitors both antisemitism and antiMuslim discrimination nearly one in every two Muslims in the bloc face racism and discrimination in their daily lives a sharp increase since 2016 it said in a report last month\nThey are targeted the report said not just because of their religion but also because of their skin color and ethnic or immigrant background Young Muslims born in Europe and women wearing religious clothing are especially affected the report said and many face racial profiling by the police",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "6",
+            "NER": [
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the European Union Agency for Fundamental Rights",
+                    "label": "ORG"
+                },
+                {
+                    "text": "neoNazi",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Aiman Mazyek",
+                    "label": "ORG"
+                },
+                {
+                    "text": "the Central Council of Muslims",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "mosques",
+                    "label": "FAC"
+                },
+                {
+                    "text": "Young Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9849918484687805
+            },
+            "Key Phrases": [
+                [
+                    "muslims",
+                    "report",
+                    "germany",
+                    "many",
+                    "discrimination",
+                    "rise",
+                    "extremist",
+                    "nationalist",
+                    "parties",
+                    "alternative"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "Given the heightened atmosphere there was much attention on Thursday’s FranceIsrael match\nHélène ConwayMouret vice president of the foreign affairs and defense committee of the French Senate said that feelings among young Muslims were running especially high because of the horrors of the long Gaza conflict and confusion about where they belong\n“There is a real identity issue with second and third generation Muslim immigrants” she said “Their parents knew they were Moroccan for example But their children wonder ‘Are they Moroccan’ and yet they are not” Nor are they always accepted as French and face significant discrimination In a way she said support for the Palestinians “brings them together as a community”\nThere have been nearly 70 arrests so far in Amsterdam including 10 Israelis for mostly minor offenses Dutch officials have decried the attacks in Amsterdam as antisemitism including what they said was an orchestrated effort to seek out Jews as they also investigate inflammatory actions and vandalism by some Israeli fans",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "7",
+            "NER": [
+                {
+                    "text": "Hélène ConwayMouret",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "French",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Muslim",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the French Senate",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Israelis",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Jews",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Palestinians",
+                    "label": "NORP"
+                },
+                {
+                    "text": "FranceIsrael",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Moroccan",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Dutch",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.6923685669898987
+            },
+            "Key Phrases": [
+                [
+                    "french",
+                    "moroccan",
+                    "much",
+                    "attention",
+                    "thursday",
+                    "franceisrael",
+                    "match",
+                    "hélène",
+                    "conwaymouret",
+                    "vice"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "“What happened over the past few days is a toxic cocktail of antisemitism hooligan behavior and anger over the war in Palestine and Israel and other countries in the Middle East” Femke Halsema the mayor of Amsterdam wrote to the City Council\n“Antisemitism can’t be answered with other racism” she added “The safety of one group cannot be at the expense of the safety of another”\nSteven Erlanger is the chief diplomatic correspondent in Europe and is based in Berlin He has reported from over 120 countries including Thailand France Israel Germany and the former Soviet Union More about Steven Erlanger\nAdvertisement",
+        "metadata": {
+            "url": "https://www.nytimes.com/2024/11/15/world/europe/israel-gaza-war-europe.html",
+            "title": "Gaza War Strains Europe’s Efforts at Social Cohesion",
+            "date": "2024-11-15T15:07:14+0000",
+            "authors": {
+                "original": "By Steven Erlanger",
+                "person": [
+                    {
+                        "firstname": "Steven",
+                        "lastname": "Erlanger",
+                        "role": "reported",
+                        "organization": "",
+                        "rank": 1
+                    }
+                ],
+                "keywords": [
+                    {
+                        "name": "subject",
+                        "value": "International Relations",
+                        "rank": 1,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Israel-Gaza War (2023- )",
+                        "rank": 2,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Europe",
+                        "rank": 3,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Israel",
+                        "rank": 4,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Demonstrations, Protests and Riots",
+                        "rank": 5,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Anti-Semitism",
+                        "rank": 6,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Discrimination",
+                        "rank": 7,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Palestinians",
+                        "rank": 8,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Muslims and Islam",
+                        "rank": 9,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Soccer",
+                        "rank": 10,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Ajax Amsterdam (Soccer Team)",
+                        "rank": 11,
+                        "major": "N"
+                    },
+                    {
+                        "name": "organizations",
+                        "value": "Maccabi Tel Aviv",
+                        "rank": 12,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "AMSTERDAM (NETHERLANDS)",
+                        "rank": 13,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Germany",
+                        "rank": 14,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "Netherlands",
+                        "rank": 15,
+                        "major": "N"
+                    },
+                    {
+                        "name": "glocations",
+                        "value": "France",
+                        "rank": 16,
+                        "major": "N"
+                    },
+                    {
+                        "name": "subject",
+                        "value": "Politics and Government",
+                        "rank": 17,
+                        "major": "N"
+                    }
+                ],
+                "section": "World",
+                "subsection": "Europe",
+                "doctype": "article",
+                "type_of_material": "News"
+            },
+            "chunk_id": "8",
+            "NER": [
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Palestine",
+                    "label": "GPE"
+                },
+                {
+                    "text": "France",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Steven Erlanger",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "the City Council",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Steven Erlanger\nAdvertisement",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Femke Halsema",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Soviet Union",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the Middle East",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Thailand",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.980400562286377
+            },
+            "Key Phrases": [
+                [
+                    "antisemitism",
+                    "israel",
+                    "countries",
+                    "safety",
+                    "past",
+                    "days",
+                    "cocktail",
+                    "hooligan",
+                    "behavior",
+                    "anger"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "Institutions meant to promote civility from soccer to song have come under severe stress from rising antisemitism and antiimmigrant politics\nNew\nListen to articles\nTap the Play button at the top of any article to hear it read aloud\nBy Steven Erlanger\nReporting from Berlin\nThe various institutions of postwar Europe were intended to keep the peace bring warring peoples together and build a sense of continental attachment and even loyalty From the growth of the European Union itself to other softer organizations dealing with culture or sports the hope has always been to keep national passions within safe larger limits\nBut growing antisemitism increased migration and more extremist antiimmigrant parties have led to backlash and divisions rather than comity The long war in Gaza has only exacerbated these conflicts and their intensity especially among young Muslims and others who feel outraged by Israeli bombings and by the tens of thousands of deaths in Gaza a large proportion of them women and children\nThose tensions were on full display in the recent violence surrounding a soccer match between an Israeli and a Dutch team in Amsterdam where the authorities are investigating what they call antisemitic attacks on Israeli fans as well as incendiary actions by both sides Amsterdam is far from the only example of the divisions in Europe over the Gaza war and of the challenges they present to European governments\nThe normally amusing Eurovision Song Contest which was held this year in Malmo Sweden a city with a significant Muslim population was marred by proPalestinian protests against Eden Golan a contestant from Israel which participates as a full member The original lyrics to her song “October Rain” in commemoration of the 1200 Israelis who died from the Hamasled attack on Oct 7 2023 which prompted Israel’s response in Gaza were rejected by organizers for their political nature so were altered to be less specific Her performance was met with booing and jeering from some in the audience but she did receive a wave of votes from online spectators pushing her to fifth place\nIt was hardly the demonstration of togetherness in art and silliness that organizers have always intended\nIn Germany where supporting the existence of Israel is a “Staatsräson” a fundamental principle of the German state there have been numerous examples of antiIsrael and proPalestinian rallies Palestinian supporters say they too have felt marginalized their voices unheard or unheeded",
+        "metadata": {
+            "chunk_id": "1",
+            "NER": [
+                {
+                    "text": "proPalestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "European",
+                    "label": "NORP"
+                },
+                {
+                    "text": "the European Union",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Israelis",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Steven Erlanger",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Eden Golan",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Eurovision Song Contest",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Staatsräson",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Palestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Dutch",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Malmo Sweden",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Muslim",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Hamasled",
+                    "label": "ORG"
+                },
+                {
+                    "text": "the Gaza war",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9963272213935852
+            },
+            "Key Phrases": [
+                [
+                    "song",
+                    "gaza",
+                    "israeli",
+                    "israel",
+                    "institutions",
+                    "soccer",
+                    "antisemitism",
+                    "antiimmigrant",
+                    "european",
+                    "divisions"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "The police in Germany have shut down proPalestinian conferences and denied entry to proPalestinian speakers while some German art organizations have withheld prizes to authors whom they have deemed to have been overly critical of Israel or of Israeli conduct in Gaza or the West Bank A year ago the Frankfurt Book Fair was accused of “shutting down” Palestinian voices after an awards ceremony to honor “Minor Detail” a novel by a Palestinian author Adania Shibli was canceled because of the war between Israel and Hamas\nJust this week a documentary film about life in the occupied West Bank that won the Berlin film festival this year “No Other Land” opened in German cinemas with renewed charges that it exhibits “antisemitic tendencies” according to the Berlin city website Berlinde\nThe director of the festival Tricia Tuttle rejected the charge and the website changed its wording\n“The Gaza war has infected everything” said Stefan Kornelius a senior editor of the German daily Süddeutsche Zeitung “The war causes people to position themselves and support a onesentence verdict on the Mideast” he said “It often runs counter to German Staatsräson on Israel which supports Israel whatever it takes and that counterreaction especially in the arts causes people to back the Palestinians with some intensity”\nWhat took place in Amsterdam however was of a different order and shook many in Europe beyond the Netherlands The match last week between an Israeli team Maccabi Tel Aviv and Amsterdam’s Ajax was part of the Europa League competition run by the Union of European Football Associations best known as UEFA\nWhile soccer has always been a deeply partisan sport stoking nationalism and sometimes related violence the sport’s near universality also provides a common bond and players from one country often play on teams in others\nFearing the kind of violence seen in Amsterdam the authorities in France which like the Netherlands has a significant minority of Arab and Muslim citizens deployed an extra 4000 police officers for a soccer match Thursday evening on the outskirts of Paris between the national teams of Israel and France",
+        "metadata": {
+            "chunk_id": "2",
+            "NER": [
+                {
+                    "text": "proPalestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europa",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Mideast",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Berlinde",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Arab",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Maccabi Tel Aviv",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Adania Shibli",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Stefan Kornelius",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "UEFA",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the Union of European Football Associations",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Muslim",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Netherlands",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Hamas",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Palestinians",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Süddeutsche Zeitung",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                },
+                {
+                    "text": "German Staatsräson",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Detail",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "the Frankfurt Book Fair",
+                    "label": "ORG"
+                },
+                {
+                    "text": "West Bank",
+                    "label": "GPE"
+                },
+                {
+                    "text": "The Gaza war",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Palestinian",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Tricia Tuttle",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the West Bank",
+                    "label": "GPE"
+                },
+                {
+                    "text": "France",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Paris",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.9798843860626221
+            },
+            "Key Phrases": [
+                [
+                    "german",
+                    "israel",
+                    "war",
+                    "amsterdam",
+                    "police",
+                    "propalestinian",
+                    "israeli",
+                    "gaza",
+                    "west",
+                    "bank"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "President Emmanuel Macron his prime minister and two former French presidents attended the match in a show of solidarity against antisemitism and though demonstrators protested nearby there was only a minor skirmish in the stands that the police quickly controlled Passions have been running high In Germany Berlin police are investigating reports that a youth team of Makkabi Berlin a Jewish football club was chased by a crowd yelling “Free Palestine” and bearing sticks and knives after a match with another Berlin club The police said that they were investigating the incident on grounds of breach of the peace incitement and insult\nIf Oct 7 changed so much for Israel and Jews abroad Israel’s asymmetric response which has brought accusations of multiple war crimes and even genocide has changed much for Arabs and Muslims in Europe too Many Muslims in Europe say they feel threatened themselves\nThe rise of extremist nationalist parties like the Alternative for Germany which has numerous neoNazi members and has used racist language to condemn immigration and call for the expulsion of nonnative German citizens has heightened those anxieties\nAiman Mazyek chairman of the Central Council of Muslims in Germany said that there is “a climate of fear” among Muslims since Oct 7 “Many Muslims in our country are uneasy they’re afraid to speak out at all and feel intimidated by the debate” he said There have been attacks on mosques and “on Muslims and also those who are perceived to be Muslims at a rate like never before” he said\nAccording to the European Union Agency for Fundamental Rights which monitors both antisemitism and antiMuslim discrimination nearly one in every two Muslims in the bloc face racism and discrimination in their daily lives a sharp increase since 2016 it said in a report last month\nThey are targeted the report said not just because of their religion but also because of their skin color and ethnic or immigrant background Young Muslims born in Europe and women wearing religious clothing are especially affected the report said and many face racial profiling by the police\nGiven the heightened atmosphere there was much attention on Thursday’s FranceIsrael match\nHélène ConwayMouret vice president of the foreign affairs and defense committee of the French Senate said that feelings among young Muslims were running especially high because of the horrors of the long Gaza conflict and confusion about where they belong",
+        "metadata": {
+            "chunk_id": "3",
+            "NER": [
+                {
+                    "text": "French",
+                    "label": "NORP"
+                },
+                {
+                    "text": "neoNazi",
+                    "label": "NORP"
+                },
+                {
+                    "text": "the Central Council of Muslims",
+                    "label": "ORG"
+                },
+                {
+                    "text": "mosques",
+                    "label": "FAC"
+                },
+                {
+                    "text": "Jews",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "German",
+                    "label": "NORP"
+                },
+                {
+                    "text": "FranceIsrael",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Emmanuel Macron",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Makkabi Berlin",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Hélène ConwayMouret",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "the European Union Agency for Fundamental Rights",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Aiman Mazyek",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Gaza",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Arabs",
+                    "label": "NORP"
+                },
+                {
+                    "text": "the French Senate",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Young Muslims",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Jewish",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.99562007188797
+            },
+            "Key Phrases": [
+                [
+                    "muslims",
+                    "police",
+                    "germany",
+                    "berlin",
+                    "much",
+                    "many",
+                    "report",
+                    "president",
+                    "french",
+                    "match"
+                ]
+            ]
+        }
+    },
+    {
+        "chunk": "“There is a real identity issue with second and third generation Muslim immigrants” she said “Their parents knew they were Moroccan for example But their children wonder ‘Are they Moroccan’ and yet they are not” Nor are they always accepted as French and face significant discrimination In a way she said support for the Palestinians “brings them together as a community”\nThere have been nearly 70 arrests so far in Amsterdam including 10 Israelis for mostly minor offenses Dutch officials have decried the attacks in Amsterdam as antisemitism including what they said was an orchestrated effort to seek out Jews as they also investigate inflammatory actions and vandalism by some Israeli fans \n“What happened over the past few days is a toxic cocktail of antisemitism hooligan behavior and anger over the war in Palestine and Israel and other countries in the Middle East” Femke Halsema the mayor of Amsterdam wrote to the City Council\n“Antisemitism can’t be answered with other racism” she added “The safety of one group cannot be at the expense of the safety of another”\nSteven Erlanger is the chief diplomatic correspondent in Europe and is based in Berlin He has reported from over 120 countries including Thailand France Israel Germany and the former Soviet Union More about Steven Erlanger\nAdvertisement",
+        "metadata": {
+            "chunk_id": "4",
+            "NER": [
+                {
+                    "text": "Palestine",
+                    "label": "GPE"
+                },
+                {
+                    "text": "French",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Moroccan",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Israelis",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Steven Erlanger",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Jews",
+                    "label": "NORP"
+                },
+                {
+                    "text": "the City Council",
+                    "label": "ORG"
+                },
+                {
+                    "text": "Steven Erlanger\nAdvertisement",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Europe",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Dutch",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Amsterdam",
+                    "label": "GPE"
+                },
+                {
+                    "text": "the Middle East",
+                    "label": "LOC"
+                },
+                {
+                    "text": "Thailand",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Germany",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Muslim",
+                    "label": "NORP"
+                },
+                {
+                    "text": "France",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Palestinians",
+                    "label": "NORP"
+                },
+                {
+                    "text": "Israel",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Femke Halsema",
+                    "label": "PERSON"
+                },
+                {
+                    "text": "Soviet Union",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Berlin",
+                    "label": "GPE"
+                },
+                {
+                    "text": "Israeli",
+                    "label": "NORP"
+                }
+            ],
+            "Sentiment": {
+                "label": "NEGATIVE",
+                "score": 0.858543872833252
+            },
+            "Key Phrases": [
+                [
+                    "antisemitism",
+                    "moroccan",
+                    "amsterdam",
+                    "israel",
+                    "countries",
+                    "safety",
+                    "real",
+                    "identity",
+                    "issue",
+                    "second"
+                ]
+            ]
+        }
+    }
+]
